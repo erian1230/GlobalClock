@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GlobalClock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div id="brand">GlobalClock</div>
+    <div id="tagline">Time, anywhere, anytime.</div>
+  </header>
+
+  <main>
+    <div id="localTime" class="big-clock">--:--:--</div>
+    <div id="localDate" class="date"></div>
+    <div id="locationLabel" class="location">Local Time</div>
+  </main>
+
+  <!-- 🔍 Search Supported Cities -->
+  <section id="search">
+    <input
+      type="text"
+      id="citySearch"
+      placeholder="Search supported cities..."
+      autocomplete="off"
+    />
+    <ul id="suggestions"></ul>
+  </section>
+
+  <!-- 🌍 Popular Cities -->
+  <section id="cityList">
+    <h2>Popular Cities</h2>
+    <div class="city-cloud">
+      <span class="city" data-city="Manila" data-tz="Asia/Manila">Manila</span>
+      <span class="city" data-city="Tokyo" data-tz="Asia/Tokyo">Tokyo</span>
+      <span class="city" data-city="New York" data-tz="America/New_York">New York</span>
+      <span class="city" data-city="London" data-tz="Europe/London">London</span>
+      <span class="city" data-city="Paris" data-tz="Europe/Paris">Paris</span>
+    </div>
+  </section>
+
+  <!-- 🇺🇸 US Time Zones -->
+  <section id="timeZones">
+    <h2>U.S. Time Zones</h2>
+    <ul>
+      <li data-name="Pacific" data-tz="America/Los_Angeles">Pacific</li>
+      <li data-name="Mountain" data-tz="America/Denver">Mountain</li>
+      <li data-name="Central" data-tz="America/Chicago">Central</li>
+      <li data-name="Eastern" data-tz="America/New_York">Eastern</li>
+    </ul>
+  </section>
+
+  <!-- ⚙️ Options -->
+  <section id="options">
+    <button id="resetBtn">Reset to Local Time</button>
+    <button id="darkModeBtn">Dark Mode</button>
+    <button id="hourFormatBtn">Switch to 12‑Hour</button>
+  </section>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
